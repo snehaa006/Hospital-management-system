@@ -23,7 +23,7 @@ $current = basename($_SERVER['PHP_SELF']);
     <a href="/pages/admin/hospitals.php" class="nav-item <?= $current==='hospitals.php'?'active':'' ?>">
       <span class="nav-icon">🏥</span> Hospitals
     </a>
-    <a href="/pages/admin/departments.php" class="nav-item <?= $current==='departments.php'?'active':'' ?>">
+    <a href="/pages/admin/hospitals.php" class="nav-item <?= $current==='hospitals.php'?'active':'' ?>">
       <span class="nav-icon">🏢</span> Departments
     </a>
     <a href="/pages/admin/staff.php" class="nav-item <?= $current==='staff.php'?'active':'' ?>">
