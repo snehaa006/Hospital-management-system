@@ -74,11 +74,11 @@ function getAppointmentsByDoctor($doctor_id) {
 function getAppointmentsByPatient($patient_id) {
     $db = getDB();
     $stmt = $db->prepare("
-        SELECT a.*, s.name AS doctor_name, d.specialization
+        SELECT a.*, s.name AS doctor_name, doc.specialization
         FROM Appointments a
         JOIN Doctors doc ON a.doctor_id = doc.doctor_id
         JOIN Staff s ON doc.doctor_id = s.staff_id
-        JOIN Departments d ON doc.department_id = d.department_id
+        JOIN Departments dep ON doc.department_id = dep.department_id
         WHERE a.patient_id = ?
         ORDER BY a.appointment_time DESC
     ");
