@@ -60,7 +60,7 @@ $total = array_sum(array_column($payments, 'amount'));
                   ?>
                   <span class="badge <?= $mc ?>"><?= $py['payment_method'] ?></span>
                 </td>
-                <td><?= date('d M Y H:i', strtotime($py['payment_date'])) ?></td>
+                <td><?= date('d M Y H:i', strtotime($row['payment_date'] ?? 'now')) ?></td>
               </tr>
               <?php endforeach; ?>
               <?php if(!$payments): ?>
